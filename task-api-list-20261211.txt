@@ -1,0 +1,19 @@
+1. IPinfo
+- Docs: https://ipinfo.io/developers
+- What it does: Returns IP geolocation, ASN, and privacy/proxy-detection data for any IPv4 or IPv6 address through a simple REST API.
+- Free tier: IPinfo Lite is $0/month with unlimited API requests — country, continent, and ASN name/domain only (no city data); no credit card required, attribution required for commercial use.
+- Why it fits vAPI Call: Paid overage is billed per request ($0.34 per 1,000 requests on the Core plan, about $0.00034 per lookup, prorated and rounded to the nearest cent), so one x402 payment maps cleanly to one lookup; a single lookup is a tiny, stateless, idempotent GET, ideal for per-call pricing.
+
+2. ScreenshotOne
+- Docs: https://screenshotone.com/docs/getting-started/
+- What it does: Renders any URL or HTML into a screenshot image (PNG, JPEG, WebP, full-page capture) or a PDF through a simple GET/POST API.
+- Free tier: 100 screenshots per month, all features included, no credit card required.
+- Why it fits vAPI Call: Extra screenshots are billed per screenshot ($0.009 each on Basic, $0.006 on Growth, $0.004 on Scale, opt-in overage) and only successful renders count, so one x402 payment buys exactly one render — a natural per-call unit.
+
+3. TinyPNG
+- Docs: https://tinypng.com/developers
+- What it does: Smart lossy compression (plus resize and format conversion) of PNG, JPEG, WebP, AVIF, and JPEG XL images through a REST API.
+- Free tier: The first 500 compressions each month are free, no payment method required; only successful compressions are billed.
+- Why it fits vAPI Call: Pure pay-per-use with no subscription or minimum — $0.009 per compression for compressions 501–10,000/month and $0.002 above 10,000 — so a single x402 payment maps exactly to one compression.
+
+Verification: I paginated the full vAPI Call catalogue (472 items) and ran targeted searches for "ipinfo", "screenshotone", "tinypng" and "tinyjpg" — all returned 0 results, and none of the three appears in any listing title. Pricing and free-tier figures were verified against each vendor's own pages.
